@@ -24,52 +24,52 @@ Search the backpack and crafting lists by item name. Costs can be paid from your
 | Fired brick | material | 1 | Clay fired into a lasting building material. Used for hearths and stronger walls. |
 | Rope | material | 1 | Twisted plant fiber. Holds bridges, tools and shelters together. |
 | Woven cloth | material | 1 | Soft woven fiber for clothing, tents and home comforts. |
-| Garden seed | material | 1 | Plant in a garden bed. After several minutes of daylight, harvest fresh vegetables. |
+| Garden seed | material | 1 | Plant in a garden. It ripens after several minutes of active world time and returns vegetables and a new seed packet. |
 | Dew gel | material | 1 | A cool gel left by wetland creatures. Used in healing salves and lamps. |
 | Bitter sac | material | 1 | Handled carefully, its bitter oils make powerful expedition tonics. |
-| Wind feather | material | 1 | A light, strong feather for arrows, charms and highland equipment. |
+| Wind feather | material | 1 | A light, strong feather used in storm pins and traveler supplies. |
 | Survey relic | material | 1 | A surviving piece of the old survey network. Bring it to a resonance bench. |
-| Wild berries | consumable | 1 | Restores 12 food, 0 water and 0 health. Use it from your backpack when needed. |
-| Spring water | consumable | 1 | Restores 0 food, 35 water and 0 health. Use it from your backpack when needed. |
-| Field mushroom | consumable | 1 | Restores 8 food, 0 water and 0 health. Use it from your backpack when needed. |
-| Garden vegetables | consumable | 1 | Restores 22 food, 8 water and 0 health. Use it from your backpack when needed. |
-| Fresh fish | consumable | 1 | Restores 10 food, 0 water and 0 health. Use it from your backpack when needed. |
-| Wild honey | consumable | 1 | Restores 16 food, 0 water and 6 health. Use it from your backpack when needed. |
-| Campfire roast | consumable | 1 | Restores 42 food, 0 water and 15 health. Use it from your backpack when needed. |
-| Trail stew | consumable | 1 | Restores 48 food, 20 water and 20 health. Use it from your backpack when needed. |
-| Herb-grilled fish | consumable | 1 | Restores 38 food, 0 water and 16 health. Use it from your backpack when needed. |
-| Travel provisions | consumable | 1 | Restores 55 food, 12 water and 10 health. Use it from your backpack when needed. |
-| Reed tea | consumable | 1 | Restores 0 food, 55 water and 8 health. Use it from your backpack when needed. |
-| Healing salve | consumable | 1 | Restores 0 food, 0 water and 38 health. Use it from your backpack when needed. |
-| Clean bandage | consumable | 1 | Restores 0 food, 0 water and 20 health. Use it from your backpack when needed. |
-| Restoring tonic | consumable | 1 | Restores 12 food, 15 water and 60 health. Use it from your backpack when needed. |
-| Trail blade | weapon | 1 | A tier 1 blade. Equip it, aim toward your target and use the attack button. |
-| Trail spear | weapon | 1 | A tier 1 spear. Equip it, aim toward your target and use the attack button. |
-| Trail bow | weapon | 1 | A tier 1 bow. Equip it, aim toward your target and use the attack button. |
-| Trail resonance focus | weapon | 1 | A tier 1 resonance focus. Equip it, aim toward your target and use the attack button. |
-| Trail axe | tool | 1 | A tier 1 axe. Use it to gather stronger materials and defend yourself. |
-| Trail pickaxe | tool | 1 | A tier 1 pickaxe. Use it to gather stronger materials and defend yourself. |
+| Wild berries | consumable | 1 | Restores 12 food, 12 stamina. Use it from your backpack when needed. |
+| Spring water | consumable | 1 | Restores 35 water. Use it from your backpack when needed. |
+| Field mushroom | consumable | 1 | Restores 8 food, 8 stamina. Use it from your backpack when needed. |
+| Garden vegetables | consumable | 1 | Restores 22 food, 8 water, 22 stamina. Use it from your backpack when needed. |
+| Fresh fish | consumable | 1 | Restores 10 food, 10 stamina. Use it from your backpack when needed. |
+| Wild honey | consumable | 1 | Restores 16 food, 6 health, 22 stamina. Use it from your backpack when needed. |
+| Campfire roast | consumable | 1 | Restores 42 food, 15 health, 30 stamina. Use it from your backpack when needed. |
+| Trail stew | consumable | 1 | Restores 48 food, 20 water, 20 health, 30 stamina. Use it from your backpack when needed. |
+| Herb-grilled fish | consumable | 1 | Restores 38 food, 16 health, 30 stamina. Use it from your backpack when needed. |
+| Travel provisions | consumable | 1 | Restores 55 food, 12 water, 10 health, 30 stamina. Use it from your backpack when needed. |
+| Reed tea | consumable | 1 | Restores 55 water, 8 health, 8 stamina. Use it from your backpack when needed. |
+| Healing salve | consumable | 1 | Restores 38 health, 30 stamina. Use it from your backpack when needed. |
+| Clean bandage | consumable | 1 | Restores 20 health, 20 stamina. Use it from your backpack when needed. |
+| Restoring tonic | consumable | 1 | Restores 12 food, 15 water, 60 health, 30 stamina. Use it from your backpack when needed. |
+| Trail blade | weapon | 1 | A close-range blade. Base damage: 8. Equip from your backpack. |
+| Trail spear | weapon | 1 | A long-reaching thrusting weapon. Base damage: 8. Equip from your backpack. |
+| Trail bow | weapon | 1 | Fires an arrow toward your aim. Base damage: 8. Equip from your backpack. |
+| Trail resonance focus | weapon | 1 | Launches a bolt of resonance toward your aim. Base damage: 8. Equip from your backpack. |
+| Trail axe | tool | 1 | Chops timber. Interact beside a tree to harvest it. Base damage: 8. Equip from your backpack. |
+| Trail pickaxe | tool | 1 | Mines stone and ore up to tier 1. Base damage: 8. Equip from your backpack. |
 | Trail field coat | armor | 1 | Reduces incoming damage by 2. Equip from your backpack. |
-| Copper blade | weapon | 2 | A tier 2 blade. Equip it, aim toward your target and use the attack button. |
-| Copper spear | weapon | 2 | A tier 2 spear. Equip it, aim toward your target and use the attack button. |
-| Copper bow | weapon | 2 | A tier 2 bow. Equip it, aim toward your target and use the attack button. |
-| Copper resonance focus | weapon | 2 | A tier 2 resonance focus. Equip it, aim toward your target and use the attack button. |
-| Copper axe | tool | 2 | A tier 2 axe. Use it to gather stronger materials and defend yourself. |
-| Copper pickaxe | tool | 2 | A tier 2 pickaxe. Use it to gather stronger materials and defend yourself. |
+| Copper blade | weapon | 2 | A close-range blade. Base damage: 14. Equip from your backpack. |
+| Copper spear | weapon | 2 | A long-reaching thrusting weapon. Base damage: 14. Equip from your backpack. |
+| Copper bow | weapon | 2 | Fires an arrow toward your aim. Base damage: 14. Equip from your backpack. |
+| Copper resonance focus | weapon | 2 | Launches a bolt of resonance toward your aim. Base damage: 14. Equip from your backpack. |
+| Copper axe | tool | 2 | Chops timber. Interact beside a tree to harvest it. Base damage: 14. Equip from your backpack. |
+| Copper pickaxe | tool | 2 | Mines stone and ore up to tier 2. Base damage: 14. Equip from your backpack. |
 | Copper field coat | armor | 2 | Reduces incoming damage by 4. Equip from your backpack. |
-| Iron blade | weapon | 3 | A tier 3 blade. Equip it, aim toward your target and use the attack button. |
-| Iron spear | weapon | 3 | A tier 3 spear. Equip it, aim toward your target and use the attack button. |
-| Iron bow | weapon | 3 | A tier 3 bow. Equip it, aim toward your target and use the attack button. |
-| Iron resonance focus | weapon | 3 | A tier 3 resonance focus. Equip it, aim toward your target and use the attack button. |
-| Iron axe | tool | 3 | A tier 3 axe. Use it to gather stronger materials and defend yourself. |
-| Iron pickaxe | tool | 3 | A tier 3 pickaxe. Use it to gather stronger materials and defend yourself. |
+| Iron blade | weapon | 3 | A close-range blade. Base damage: 23. Equip from your backpack. |
+| Iron spear | weapon | 3 | A long-reaching thrusting weapon. Base damage: 23. Equip from your backpack. |
+| Iron bow | weapon | 3 | Fires an arrow toward your aim. Base damage: 23. Equip from your backpack. |
+| Iron resonance focus | weapon | 3 | Launches a bolt of resonance toward your aim. Base damage: 23. Equip from your backpack. |
+| Iron axe | tool | 3 | Chops timber. Interact beside a tree to harvest it. Base damage: 23. Equip from your backpack. |
+| Iron pickaxe | tool | 3 | Mines stone and ore up to tier 3. Base damage: 23. Equip from your backpack. |
 | Iron field coat | armor | 3 | Reduces incoming damage by 6. Equip from your backpack. |
-| Stormglass blade | weapon | 4 | A tier 4 blade. Equip it, aim toward your target and use the attack button. |
-| Stormglass spear | weapon | 4 | A tier 4 spear. Equip it, aim toward your target and use the attack button. |
-| Stormglass bow | weapon | 4 | A tier 4 bow. Equip it, aim toward your target and use the attack button. |
-| Stormglass resonance focus | weapon | 4 | A tier 4 resonance focus. Equip it, aim toward your target and use the attack button. |
-| Stormglass axe | tool | 4 | A tier 4 axe. Use it to gather stronger materials and defend yourself. |
-| Stormglass pickaxe | tool | 4 | A tier 4 pickaxe. Use it to gather stronger materials and defend yourself. |
+| Stormglass blade | weapon | 4 | A close-range blade. Base damage: 35. Equip from your backpack. |
+| Stormglass spear | weapon | 4 | A long-reaching thrusting weapon. Base damage: 35. Equip from your backpack. |
+| Stormglass bow | weapon | 4 | Fires an arrow toward your aim. Base damage: 35. Equip from your backpack. |
+| Stormglass resonance focus | weapon | 4 | Launches a bolt of resonance toward your aim. Base damage: 35. Equip from your backpack. |
+| Stormglass axe | tool | 4 | Chops timber. Interact beside a tree to harvest it. Base damage: 35. Equip from your backpack. |
+| Stormglass pickaxe | tool | 4 | Mines stone and ore up to tier 4. Base damage: 35. Equip from your backpack. |
 | Stormglass field coat | armor | 4 | Reduces incoming damage by 8. Equip from your backpack. |
 | Timber floor | building | 1 | A continuous timber foundation. Furniture and walls can stand on top. |
 | Packed trail | building | 1 | Mark a route through your camp with packed dirt and stepping stones. |
@@ -113,24 +113,24 @@ Search the backpack and crafting lists by item name. Costs can be paid from your
 | Resonance bench | building | 4 | A crafting station. Stand nearby to make its recipes in the crafting menu. |
 | Courtyard spring | building | 2 | A dependable source of drinking water. Interact to refill your supplies. |
 | Fishing rod | tool | 1 | Cast your line beside water. Watch for the splash, then interact again. |
-| Pond perch | consumable | 1 | A regional catch. Eat for 14 food, or clean one at a cooking pot to make two portions of fish for recipes. |
-| Reed eel | consumable | 1 | A regional catch. Eat for 14 food, or clean one at a cooking pot to make two portions of fish for recipes. |
-| Ash char | consumable | 1 | A regional catch. Eat for 14 food, or clean one at a cooking pot to make two portions of fish for recipes. |
-| Pine trout | consumable | 1 | A regional catch. Eat for 14 food, or clean one at a cooking pot to make two portions of fish for recipes. |
-| Glassfin | consumable | 1 | A regional catch. Eat for 14 food, or clean one at a cooking pot to make two portions of fish for recipes. |
+| Pond perch | consumable | 1 | Restores 14 food, 10 stamina. A regional catch. Eat for 14 food, or clean one at a cooking pot to make two portions of fish for recipes. |
+| Reed eel | consumable | 1 | Restores 14 food, 10 stamina. A regional catch. Eat for 14 food, or clean one at a cooking pot to make two portions of fish for recipes. |
+| Ash char | consumable | 1 | Restores 14 food, 10 stamina. A regional catch. Eat for 14 food, or clean one at a cooking pot to make two portions of fish for recipes. |
+| Pine trout | consumable | 1 | Restores 14 food, 10 stamina. A regional catch. Eat for 14 food, or clean one at a cooking pot to make two portions of fish for recipes. |
+| Glassfin | consumable | 1 | Restores 14 food, 10 stamina. A regional catch. Eat for 14 food, or clean one at a cooking pot to make two portions of fish for recipes. |
 | Berry seed | material | 1 | Plant in a garden bed. Harvest three crops and one seed when ready. |
 | Reed seed | material | 2 | Plant in a garden bed. Harvest three crops and one seed when ready. |
 | Mushroom spawn | material | 2 | Plant in a garden bed. Harvest three crops and one seed when ready. |
 | Sunroot seed | material | 3 | Plant in a garden bed. Harvest three crops and one seed when ready. |
-| Sunroot | consumable | 1 | A sweet golden root. Restores 20 food. Grow it in a garden or find it in Cinderstep. |
-| Honey tea | consumable | 1 | Restores 0 food, 65 water and 10 health. Prevents exposure from rising. Lasts 240 seconds. |
-| Woodland skewer | consumable | 1 | Restores 38 food, 0 water and 12 health. Stamina recovers 35% faster. Lasts 180 seconds. |
-| Hearth berry tart | consumable | 1 | Restores 50 food, 0 water and 20 health. Hunger and thirst rise 30% more slowly. Lasts 240 seconds. |
-| Reedglass chowder | consumable | 1 | Restores 55 food, 20 water and 25 health. Restores 1 health each second. Lasts 180 seconds. |
-| Golden root roast | consumable | 1 | Restores 65 food, 0 water and 20 health. Reduces incoming damage by 2. Lasts 240 seconds. |
-| Trail-smoked fish | consumable | 1 | Restores 50 food, 0 water and 5 health. Sprinting uses 30% less stamina. Lasts 240 seconds. |
-| Syrup trail pack | consumable | 1 | Restores 80 food, 0 water and 10 health. Hunger and thirst rise 30% more slowly. Lasts 300 seconds. |
-| Clearwater tonic | consumable | 1 | Restores 0 food, 30 water and 30 health. Weapon damage increases by 10%. Lasts 180 seconds. |
+| Sunroot | consumable | 1 | Restores 20 food, 10 stamina. A sweet golden root. Restores 20 food. Grow it in a garden or find it in Cinderstep. |
+| Honey tea | consumable | 1 | Restores 65 water, 10 health, 20 stamina. Prevents exposure from rising. Lasts 240 seconds. |
+| Woodland skewer | consumable | 1 | Restores 38 food, 12 health, 20 stamina. Stamina recovers 35% faster. Lasts 180 seconds. |
+| Hearth berry tart | consumable | 1 | Restores 50 food, 20 health, 20 stamina. Hunger and thirst rise 30% more slowly. Lasts 240 seconds. |
+| Reedglass chowder | consumable | 1 | Restores 55 food, 20 water, 25 health, 20 stamina. Restores 1 health each second. Lasts 180 seconds. |
+| Golden root roast | consumable | 1 | Restores 65 food, 20 health, 20 stamina. Reduces incoming damage by 2. Lasts 240 seconds. |
+| Trail-smoked fish | consumable | 1 | Restores 50 food, 5 health, 20 stamina. Sprinting uses 30% less stamina. Lasts 240 seconds. |
+| Syrup trail pack | consumable | 1 | Restores 80 food, 10 health, 20 stamina. Hunger and thirst rise 30% more slowly. Lasts 300 seconds. |
+| Clearwater tonic | consumable | 1 | Restores 30 water, 30 health, 20 stamina. Weapon damage increases by 10%. Lasts 180 seconds. |
 | Trail compass | trinket | 2 | Move 8% faster while equipped. |
 | Reed charm | trinket | 2 | Gardens grow 15% faster while equipped. |
 | Cinder token | trinket | 3 | Take 2 less damage while equipped. |
@@ -141,14 +141,14 @@ Search the backpack and crafting lists by item name. Costs can be paid from your
 | Sunblossom | material | 1 | A regional herb used in expedition cordials. Gather it in the wilds or trade for it. |
 | Alpine sage | material | 1 | A regional herb used in expedition cordials. Gather it in the wilds or trade for it. |
 | Hollow orchid | material | 1 | A regional herb used in expedition cordials. Gather it in the wilds or trade for it. |
-| Mint cordial | consumable | 1 | Move 10% faster. Lasts 240 seconds. |
-| Sun cordial | consumable | 1 | Prevents exposure from rising. Lasts 240 seconds. |
-| Sage draught | consumable | 1 | Stamina recovers 35% faster. Lasts 240 seconds. |
-| Orchid cordial | consumable | 1 | Weapon damage increases by 10%. Lasts 240 seconds. |
+| Mint cordial | consumable | 1 | Restores 25 water, 10 health, 20 stamina. Move 10% faster. Lasts 240 seconds. |
+| Sun cordial | consumable | 1 | Restores 25 water, 10 health, 20 stamina. Prevents exposure from rising. Lasts 240 seconds. |
+| Sage draught | consumable | 1 | Restores 25 water, 10 health, 20 stamina. Stamina recovers 35% faster. Lasts 240 seconds. |
+| Orchid cordial | consumable | 1 | Restores 25 water, 10 health, 20 stamina. Weapon damage increases by 10%. Lasts 240 seconds. |
 | Golden grain | material | 1 | Mill ripe grain into flour, or save it for seed packets. |
 | Grain seed | material | 1 | Plant in a garden. Harvest grain and a new seed packet when it ripens. |
 | Stoneground flour | material | 1 | Ground at a grain mill. Used to bake filling camp bread. |
-| Hearth flatbread | consumable | 1 | Restores 45 food and 8 health. A simple reward for tending your own fields. |
+| Hearth flatbread | consumable | 1 | Restores 45 food, 8 health, 20 stamina. A simple reward for tending your own fields. |
 
 ## Recipes
 
